@@ -4,7 +4,7 @@ A full-stack ETL data processing and monitoring platform that simplifies CSV ing
 
 ## 🚀 Live Application
 
-- **Frontend:** https://csv-compass-data-pipeline-etl-monitoring-studio.vercel.app
+- **Frontend:** https://csv-compass-data-pipeline-etl-monit.vercel.app
 - **Backend API:** https://csv-compass-data-pipeline-etl-monitoring.onrender.com
 - **API Health:** https://csv-compass-data-pipeline-etl-monitoring.onrender.com/health
 - **GitHub Repository:** https://github.com/Rakhi1018/CSV-Compass-Data-Pipeline-ETL-Monitoring-Studio
